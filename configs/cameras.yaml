@@ -1,0 +1,6 @@
+cameras:
+    camera-1:
+      rtsp: rtsp://admin:123456@192.168.1.100:554/user=admin_password=123456_channel=1_stream=0.sdp
+      fps: 30
+      width: 1920
+      height: 1080
